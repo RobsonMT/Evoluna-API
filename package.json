@@ -28,7 +28,7 @@
     "nodemailer-express-handlebars": "^5.0.0",
     "pg": "^8.4.0",
     "reflect-metadata": "^0.1.13",
-    "typeorm": "0.3.6",
+    "typeorm": "0.3.31",
     "uuid": "^8.3.2",
     "yup": "^0.32.11"
   },
